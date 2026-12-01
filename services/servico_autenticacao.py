@@ -108,3 +108,6 @@ class ServicoAutenticacao:
         self.codigos[usuario.email] = verificacao
 
         self.ultimos_envios[usuario.email] = time.monotonic()
+
+    def listar_usuarios(self) -> list[Usuario]:
+        return list(self.usuarios.values())
